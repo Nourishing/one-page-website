@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classic Barber Studio | Koforidua</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css"
+</head>
+
+<body>
+  <!-- Header & Navigation -->
+  <header id="home">
+    <h1>Classic Barber Studio</h1>
+    <p><em>Precision Haircuts, Beard Grooming &amp; Classic Shaves in Koforidua</em></p>
+   
+    <nav aria-label="Primary Navigation">
+      <a href="#about">About Us</a> |
+      <a href="#services">Services &amp; Prices</a> |
+      <a href="#booking">Book Appointment</a> |
+      <a href="#contact">Location &amp; Hours</a>
+    </nav>
+    <hr>
+  </header>
+  
+  <!-- Main Content -->
+  <main>
+    <!-- About Section -->
+    <section id="about">
+      <h2>Welcome to Classic Barber Studio</h2>
+      <p>
+        Located in the heart of Koforidua, <strong>Classic Barber Studio</strong> offers a relaxed, hygienic, and modern grooming experience. Whether you need a sharp skin fade for the weekend, a neat trim for the office, or a traditional hot towel shave, our experienced barbers have you covered.
+      </p>
+      
+      <hr>
+    </section>
+    <!-- Services & Pricing Table -->
+    <section id="services">
+      <h2>Services &amp; Price List</h2>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Price (GHS)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Classic Haircut / Taper Fade</td>
+            <td>₵40</td>
+          </tr>
+          <tr>
+            <td>Skin Fade &amp; Razor Line-Up</td>
+            <td>₵50</td>
+          </tr>
+          <tr>
+            <td>Beard Trim &amp; Hot Towel Shave</td>
+            <td>₵30</td>
+          </tr>
+          <tr>
+            <td>Full VIP Package (Cut, Beard &amp; Facial Wash)</td>
+            <td>₵80</td>
+          </tr>
+          <tr>
+            <td>Kids Haircut (Under 12)</td>
+            <td>₵25</td>
+          </tr>
+        </tbody>
+      </table>
+      <hr>
+    </section>
+    <!-- Booking Form Section -->
+    <section id="booking">
+      <h2>Book a Service</h2>
+      <p>Skip the queue by reserving your preferred time slot below.</p>
+      <form action="#" method="post">
+        <p>
+          <label for="fullname"><strong>Full Name:</strong></label><br>
+          <input type="text" id="fullname" name="fullname" placeholder="e.g., Kwame Mensah" required>
+        </p>
+        <p>
+          <label for="phone"><strong>Phone/WhatsApp Number:</strong></label><br>
+          <input type="tel" id="phone" name="phone" placeholder="e.g., 024 123 4567" required>
+        </p>
+        <p>
+          <label for="service"><strong>Select Service:</strong></label><br>
+          <select id="service" name="service">
+            <option value="classic">Classic Haircut (₵40)</option>
+            <option value="skinfade">Skin Fade &amp; Line-Up (₵50)</option>
+            <option value="beard">Beard Trim &amp; Hot Towel (₵30)</option>
+            <option value="vip">Full VIP Package (₵80)</option>
+            <option value="kids">Kids Haircut (₵25)</option>
+          </select>
+        </p>
+        <p>
+          <label for="date"><strong>Preferred Date:</strong></label><br>
+          <input type="date" id="date" name="date" required>
+        </p>
+        <p>
+          <label for="notes"><strong>Special Requests (Optional):</strong></label><br>
+          <textarea id="notes" name="notes" rows="3" cols="30" placeholder="Preferred barber or style notes..."></textarea>
+        </p>
+        <button type="submit">Reserve Appointment</button>
+      </form>
+      <hr>
+    </section>
+    <!-- Contact & Location Section -->
+    <section id="contact">
+      <h2>Visit or Contact Us</h2>
+      <address>
+        <strong>Classic Barber Studio</strong><br>
+        Osabene Junction 4, Near Opoku Nsiah Junction<br>
+        Koforidua, Eastern Region, Ghana<br><br>
+        <strong>Phone/WhatsApp:</strong> <a href="tel:+233557403586">+233 55 740 3586</a><br>
+        <strong>Email:</strong> <a href="mailto:classicbarberbookings@gmail.com.com">classicbarberbookings@gmail.com</a>
+      </address>
+      <h3>Opening Hours</h3>
+      <ul>
+        <li><strong>Monday – Friday:</strong> 8:30 AM – 8:00 PM</li>
+        <li><strong>Saturday:</strong> 8:00 AM – 9:30 PM</li>
+        <li><strong>Sunday:</strong> 1:00 PM – 7:00 PM</li>
+      </ul>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer>
+    <hr>
+    <p><small>&copy; 2026 Classic Barber Studio Koforidua. All rights reserved. </p>
+  </footer>
+</body>
+</html>

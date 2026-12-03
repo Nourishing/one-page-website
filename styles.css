@@ -1,0 +1,230 @@
+/* Color Palette & Variables */
+:root {
+  --bg-dark: #111315;
+  --bg-light: #f6f7f9;
+  --surface: #ffffff;
+  --text-main: #1f2937;
+  --text-muted: #5b6472;
+  --gold: #d4af37;
+  --gold-hover: #b89422;
+  --border: #e5e7eb;
+}
+/* Reset & Base Typography */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-main);
+  line-height: 1.65;
+}
+h1, h2, h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  line-height: 1.25;
+}
+/* Hide raw <hr> lines visually while keeping them in HTML for semantic separation */
+hr {
+  border: none;
+  margin: 0;
+}
+/* Header & Navigation */
+header {
+  background: linear-gradient(135deg, #111315 0%, #22262a 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 3.5rem 1.5rem 2.5rem;
+}
+header h1 {
+  font-size: clamp(2.2rem, 5vw, 3.25rem);
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.5px;
+}
+header p {
+  font-size: 1.05rem;
+  color: #d1d5db;
+  margin-bottom: 2rem;
+}
+header p em {
+  font-style: normal;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  max-width: 720px;
+  margin: 0 auto;
+}
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: all 0.2s ease;
+}
+nav a:hover {
+  background-color: var(--gold);
+  color: var(--bg-dark);
+  border-color: var(--gold);
+}
+/* Main Layout & Cards */
+main {
+  max-width: 860px;
+  margin: 2.5rem auto;
+  padding: 0 1.25rem;
+}
+section {
+  background-color: var(--surface);
+  border-radius: 12px;
+  padding: 2.25rem 1.75rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+section h2 {
+  font-size: 1.75rem;
+  color: var(--bg-dark);
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  display: inline-block;
+}
+section h3 {
+  font-size: 1.25rem;
+  color: var(--bg-dark);
+  margin: 1.75rem 0 0.75rem;
+}
+section > p {
+  color: var(--text-muted);
+  margin-bottom: 1.25rem;
+}
+/* Lists (About Highlights & Opening Hours) */
+section ul {
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+section ul li {
+  background-color: var(--bg-light);
+  padding: 0.85rem 1.1rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+/* Services & Pricing Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+  border-radius: 8px;
+  overflow: hidden;
+}
+thead {
+  background-color: var(--bg-dark);
+  color: #ffffff;
+}
+th {
+  text-align: left;
+  padding: 1rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.75px;
+}
+td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.95rem;
+}
+tbody tr:last-child td {
+  border-bottom: none;
+}
+tbody tr:hover {
+  background-color: #fcfaf2;
+}
+td:first-child {
+  font-weight: 600;
+  color: var(--bg-dark);
+}
+td:last-child {
+  font-weight: 700;
+  color: var(--bg-dark);
+}
+/* Booking Form */
+form p {
+  margin-bottom: 1.2rem;
+}
+form br {
+  display: none;
+}
+label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.9rem;
+  color: var(--text-main);
+}
+input, select, textarea {
+  width: 100%;
+  padding: 0.75rem 0.95rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--text-main);
+  background-color: #ffffff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+button[type="submit"] {
+  background-color: var(--gold);
+  color: var(--bg-dark);
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.9rem 2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+button[type="submit"]:hover {
+  background-color: var(--gold-hover);
+  transform: translateY(-1px);
+}
+/* Contact Address */
+address {
+  font-style: normal;
+  background-color: var(--bg-light);
+  padding: 1.25rem;
+  border-radius: 8px;
+  line-height: 1.8;
+}
+/* Footer */
+footer {
+  background-color: var(--bg-dark);
+  color: #9ca3af;
+  text-align: center;
+  padding: 2rem 1.5rem;
+}
+footer a {
+  color: var(--gold);
+  text-decoration: none;
+  font-weight: 600;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+/* Desktop Enhancement */
+@media (min-width: 640px) {
+  button[type="submit"] {
+    width: auto;
+  }
+}
